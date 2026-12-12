@@ -2,8 +2,6 @@
 
 **Un battle royale gratuit fait au Québec.** Saute de l'avion au-dessus de la Presqu'île, ramasse des armes et des plaques, prends une auto, et sois le dernier debout.
 
-![La ville de la Presqu'île](images/ville.png)
-
 ## ⬇️ Télécharger
 
 **[Télécharger le lanceur (VectorBreachLauncher.exe)](https://github.com/TROSHAY/VectorBreach/releases/latest/download/VectorBreachLauncher.exe)**
