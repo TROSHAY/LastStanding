@@ -1,6 +1,6 @@
-# VectorBreach — Last Standing
+# Last Standing
 
-**[⬇️ Télécharger le lanceur](https://github.com/TROSHAY/VectorBreach/releases/latest/download/VectorBreachLauncher.exe)**
+**[⬇️ Télécharger le lanceur](https://github.com/TROSHAY/LastStanding/releases/latest/download/VectorBreachLauncher.exe)**
 
 1. Lance `VectorBreachLauncher.exe`. Si Windows bloque : **Informations complémentaires**, puis **Exécuter quand même**.
 2. Il installe le jeu tout seul.
