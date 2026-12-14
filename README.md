@@ -1,8 +1,8 @@
 # ASHSECTOR
 
-**[⬇️ Télécharger le lanceur](https://github.com/TROSHAY/LastStanding/releases/latest/download/LastStandingLauncher.exe)**
+**[⬇️ Télécharger le lanceur](https://github.com/TROSHAY/LastStanding/releases/latest/download/ASHSECTORLauncher.exe)**
 
-1. Lance `LastStandingLauncher.exe`. Si Windows bloque : **Informations complémentaires**, puis **Exécuter quand même**.
+1. Lance `ASHSECTORLauncher.exe`. Si Windows bloque : **Informations complémentaires**, puis **Exécuter quand même**.
 2. Il installe le jeu tout seul.
 3. **ASHSECTOR**, puis **JOUER EN LIGNE**.
 
